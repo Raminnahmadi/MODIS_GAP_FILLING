@@ -36,12 +36,14 @@ from tensorly.decomposition import parafac
 # 0. BASE DIRECTORY (REPO-RELATIVE PATHS)
 # =========================================================
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+mat_path = os.path.join(BASE_DIR, "MODIS_Aug.mat")
+
+data = sio.loadmat(mat_path)
 
 # =========================================================
 # 1. LOAD DATA
 # =========================================================
 mat_path = os.path.join(BASE_DIR, "MODIS_Aug.mat")
-print(f"Loading MODIS data from: {mat_path}")
 
 data = sio.loadmat(mat_path)
 training_tensor = data["training_tensor"].astype(float)
@@ -346,3 +348,4 @@ lengthscales = final_model.covar_module.base_kernel.lengthscale.cpu().detach().n
 print(f"Latitude  : {lengthscales[0]:.4f}")
 print(f"Longitude : {lengthscales[1]:.4f}")
 print(f"Time      : {lengthscales[2]:.4f}")
+
