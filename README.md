@@ -61,4 +61,3 @@ Tested with Python 3.9+. Recommended packages:
 ```bash
 pip install numpy scipy scikit-learn torch gpytorch tensorly matplotlib
 
-## 2. How to Run
