@@ -40,7 +40,7 @@ The project is organized into two main scripts:
   - Loads:
     - `MODIS_Aug.mat`
     - `MODIS_Final_3000IP_Matern_Reconstruction.mat`
-    - `MODIS_Final_RBF_Reconstruction.mat` *(optional – only if you also upload an RBF run)*
+    - `MODIS_Final_RBF_Reconstruction.mat` 
     - `MODIS_TF_Reconstruction.mat`
   - Computes RMSE, MAE, R², standard deviation, correlation, and centered RMSE
   - Produces all figures used in the report:
